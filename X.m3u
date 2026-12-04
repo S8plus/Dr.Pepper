@@ -4410,6 +4410,15 @@ https://vz-8fe26208-8ed.b-cdn.net/941cfc79-7fc5-4b85-acf4-52a5ceff166e/playlist.
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/DfHnw3G9/Chili-Pepper-512x586p-01.png" group-title="",os-1.4
 https://vz-8fe26208-8ed.b-cdn.net/a1af2e5f-7e6a-4fd3-aa9f-9fb57b1a7a50/play_1080p.mp4
 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/DfHnw3G9/Chili-Pepper-512x586p-01.png" group-title="",os-1.8
+https://vz-8fe26208-8ed.b-cdn.net/9717f579-ee0e-429d-8370-5ce834c81b11/play_480p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/DfHnw3G9/Chili-Pepper-512x586p-01.png" group-title="",os-1.13
+https://vz-8fe26208-8ed.b-cdn.net/5fa32460-04b8-46a9-a50b-3768bce00ede/play_480p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/DfHnw3G9/Chili-Pepper-512x586p-01.png" group-title="",os-1.18
+https://vz-8fe26208-8ed.b-cdn.net/00f93fc8-5cda-4c8d-9232-dee7e5d2f2a2/play_480p.mp4
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/DfHnw3G9/Chili-Pepper-512x586p-01.png" group-title="",oj-0.1.0
 https://vz-8fe26208-8ed.b-cdn.net/d0eafb95-f7d9-4eae-9046-1e767099610e/play_1080p.mp4
 
